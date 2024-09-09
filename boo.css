@@ -1,0 +1,26 @@
+header {
+    height: 100vh;
+    background-image: linear-gradient(
+        rgba(45, 92, 132, 0.5),
+        rgba(45, 92, 132, 0.5)
+      ),
+      url("assets/bg-1.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  body{background-color: #e8f1fa}
+  
+  .banner__container2 {
+    background-image: linear-gradient(
+        rgba(35, 71, 103, 0.5),
+        rgba(35, 71, 103, 0.5)
+      ),
+      url("assets/contact.jpeg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color:#e8f1fa
+    
+  }
+  
